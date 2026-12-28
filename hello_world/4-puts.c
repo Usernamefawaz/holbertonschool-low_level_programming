@@ -7,7 +7,7 @@
  */
 int main(void)
 {
-	/* هنا اكتب سطر دالة puts بالجملة المطلوبة */
+	puts("\"Programming is like building a multilingual puzzle");
 	return (0);
 }
 
