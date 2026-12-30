@@ -16,6 +16,6 @@ int main(void)
 		c++;
 	}
 	putchar('\n');
-	return (a);
+	return (0);
 }
 
