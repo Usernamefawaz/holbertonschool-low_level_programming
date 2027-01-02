@@ -12,9 +12,9 @@ int main(void)
 	n = 0;
 	while (n < 10)
 	{
-		printf("%d", n);
+		putchar(n + '0');
 		n++;
 	}
-	printf("\n");
+	putchar('\n');
 	return (0);
 }
